@@ -1,7 +1,7 @@
 = User Resource
 == POST
 Registers a new User
-* Path: /user/
+* Path: /user/{userid}/measure
 * JSON:
    {
     "typeId": {id of the type},
