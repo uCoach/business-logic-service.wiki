@@ -2,7 +2,7 @@
 
 
 == POST
-Registers a new HealthMeasure for a person
+Registers a new HealthMeasure for a person, does the first login and returns the token
 * Path: /user/{userid}/measure
 * JSON:
    {
