@@ -6,14 +6,25 @@ Registers a new HealthMeasure for a person
 * Path: /user/{userid}/measure
 * JSON:
    {
-    "typeId": {id of the type},
-    "value" : {value of the measurement}
-   }
+    "firstname": {first name},
+    "lastname": {last name},
+    "email": {email},
+    "birthdate": {birthday format yyyy-mm-dd},
+    "password": {password already encrypted},
+    "twitterUsername": {twitter username without @}
+  }
 * RESPONSE:
-   {
-    "idUser": 2,
-    "idType": 1,
-    "value": "1000",
-    "idMeasure": 666,
-    "measurement": "Kg"
-   }
+     {
+      "user": {
+        "twitterUsername": "anidi",
+        "firstname": "John",
+        "password": "encryptedPassword",
+        "birthdate": "1990-01-01",
+        "healthMeasure": [],
+        "id": 7,
+        "coach": null,
+        "email": "johnrwjonfe@mail.coa",
+        "lastname": "Snow"
+     },
+     "token": "650fdcbf86b9b9484fa78934cc5a67ad3380304d2e06e1514b03ad8d3847d27e"
+}
