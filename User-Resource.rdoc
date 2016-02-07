@@ -1,0 +1,17 @@
+= User Resource
+== POST
+Registers a new User
+* Path: /user/
+* JSON:
+   {
+    "typeId": {id of the type},
+    "value" : {value of the measurement}
+   }
+* RESPONSE:
+   {
+    "idUser": 2,
+    "idType": 1,
+    "value": "1000",
+    "idMeasure": 666,
+    "measurement": "Kg"
+   }
