@@ -27,4 +27,4 @@ Registers a new HealthMeasure for a person
         "lastname": "Snow"
      },
      "token": "650fdcbf86b9b9484fa78934cc5a67ad3380304d2e06e1514b03ad8d3847d27e"
-}
+   }
