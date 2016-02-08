@@ -2,7 +2,7 @@
 * Path: POST /user/{userid}/measure
 * Accepts: application/json
 * Produces: application/json
-* Require Authentication: Yes
+* Require Authorization: Yes
 * Body:
    {
     "typeId": {id of the type},
@@ -20,7 +20,7 @@
 ====Get Health Measures by user and measure type
 * Path: GET /user/{userid}/measurelist/{typeid}
 * Produces: application/json
-* Require Authentication: Yes
+* Require Authorization: Yes
 * Response:
    [
     {
