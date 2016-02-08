@@ -1,0 +1,46 @@
+====Create new Health Measure
+* Path: POST /user/{userid}/measure
+* Accepts: application/json
+* Produces: application/json
+* Require Authentication: Yes
+* Body:
+   {
+    "typeId": {id of the type},
+    "value" : {value of the measurement}
+   }
+* Response:
+   {
+    "idUser": 2,
+    "idType": 1,
+    "value": "1000",
+    "idMeasure": 6,
+    "measurement": "Kg"
+   }
+
+====Get Health Measures by user and measure type
+* Path: GET /user/{userid}/measurelist/{typeid}
+* Produces: application/json
+* Require Authentication: Yes
+* Response:
+   [
+    {
+      "id": 2,
+      "value": 90,
+      "createdDate": "2016-02-07",
+      "hmType": {
+        "id": 2,
+        "name": "height",
+        "units": "cm"
+      }
+    },
+    {
+      "id": 1,
+      "value": 100,
+      "createdDate": "2016-02-07",
+      "hmType": {
+        "id": 2,
+        "name": "height",
+        "units": "cm"
+      }
+    }
+   ]
