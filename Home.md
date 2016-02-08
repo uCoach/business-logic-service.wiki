@@ -1,8 +1,3 @@
-Welcome to the business-logic-service wiki!
+The business logic service is the main service of System Logic Layer and implements all the internal algorithms and procedures. It interact with authentication-api and data-service and provide a REST-like interface to the Application Layer and to the process-centric-service.
 
-We are here to talk about business!
-This service is responsible for communicating other services such as: [Data Service](https://github.com/uCoach/data-service)
- and [Authentication API](https://github.com/uCoach/authentication-api) Applying the uCoach business rules.
-
-Here we will show you all the available resources of our service!
-
+In the following pages we can find a description of each resource.
