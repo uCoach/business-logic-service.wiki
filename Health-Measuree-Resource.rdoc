@@ -1,17 +1,17 @@
-= User Resource
-== POST
-Registers a new User
-* Path: /user/{userid}/measure
-* JSON:
+====Create new Health Measure
+* Path: POST /user/{userid}/measure
+* Accepts: application/json
+* Produces: application/json
+* Body:
    {
     "typeId": {id of the type},
     "value" : {value of the measurement}
    }
-* RESPONSE:
+* Response:
    {
     "idUser": 2,
     "idType": 1,
     "value": "1000",
-    "idMeasure": 666,
+    "idMeasure": 6,
     "measurement": "Kg"
    }
