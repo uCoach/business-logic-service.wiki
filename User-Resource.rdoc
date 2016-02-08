@@ -2,7 +2,7 @@
 * Path: POST /user
 * Accepts: application/json
 * Produces: application/json
-* Requires Authentication: Yes
+* Require Authorization: Yes
 * Body:
    {
     "firstname": {first name},
