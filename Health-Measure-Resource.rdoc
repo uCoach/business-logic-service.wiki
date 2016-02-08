@@ -4,6 +4,7 @@
 == POST
 Registers a new HealthMeasure for a person, does the first login and returns the token
 * Path: /user/{userid}/measure
+* Requests Authentication: Yes
 * JSON:
    {
     "firstname": {first name},
@@ -28,3 +29,29 @@ Registers a new HealthMeasure for a person, does the first login and returns the
      },
      "token": "650fdcbf86b9b9484fa78934cc5a67ad3380304d2e06e1514b03ad8d3847d27e"
    }
+
+== GET [List of Measures]
+* Path: /user/{userid}/measurelist/{typeid}
+* Requests Authentication: Yes
+  [
+    {
+      "id": 2,
+      "value": 90,
+      "createdDate": "2016-02-07",
+      "hmType": {
+        "id": 2,
+        "name": "height",
+        "units": "cm"
+      }
+    },
+    {
+      "id": 1,
+      "value": 100,
+      "createdDate": "2016-02-07",
+      "hmType": {
+        "id": 2,
+        "name": "height",
+        "units": "cm"
+      }
+    }
+  ]
