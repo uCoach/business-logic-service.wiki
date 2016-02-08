@@ -31,9 +31,11 @@ Registers a new HealthMeasure for a person, does the first login and returns the
    }
 
 == GET [List of Measures]
+Brings a list of Health Measures from on specific kind from a defined user
 * Path: /user/{userid}/measurelist/{typeid}
 * Requests Authentication: Yes
-  [
+* RESPONSE:
+   [
     {
       "id": 2,
       "value": 90,
@@ -54,4 +56,4 @@ Registers a new HealthMeasure for a person, does the first login and returns the
         "units": "cm"
       }
     }
-  ]
+   ]
