@@ -1,0 +1,32 @@
+= Goal Resource
+
+
+== POST
+Registers a new Goal for a person
+* Path: /user/{userid}/goal
+* Requires Authentication: Yes
+* JSON:
+   {
+    "frequency" : {daily(optional)},
+    "createdDate" : {date format yyyy-mm-dd when the Goal has being created},
+    "dueDate" : {date format yyyy-mm-dd when the Goal has to be achieved},
+    "measureType" : {id of the Measure type},
+    "objective" : {comparison operator (<,<=,>,>=)},
+    "value" : {value to be achieved}
+   }
+* RESPONSE:
+   {
+    "id": 6,
+    "frequency": "daily",
+    "objective": "<=",
+    "value": 300,
+    "createdDate": "2016-02-09",
+    "dueDate": "2016-02-09",
+    "achieved": 0,
+    "hmType": {
+      "id": 1,
+      "name": "weight",
+      "units": "kg"
+    }
+   }
+   
