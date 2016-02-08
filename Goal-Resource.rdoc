@@ -27,4 +27,38 @@
       "units": "kg"
     }
    }
-   
+====Request the list of goals
+* Path: GET /user/{userid}/goalsList
+* Require Authorization: Yes
+* Produces: application/json
+* Response:
+   [
+    {
+      "id": 6,
+      "frequency": "daily",
+      "objective": "<=",
+      "value": 300,
+      "createdDate": "2016-02-08",
+      "dueDate": "2016-02-08",
+      "achieved": 0,
+      "hmType": {
+        "id": 1,
+        "name": "weight",
+        "units": "kg"
+      }
+    },
+    {
+      "id": 5,
+      "frequency": "daily",
+      "objective": "<=",
+      "value": 300,
+      "createdDate": "2016-02-08",
+      "dueDate": "2016-02-08",
+      "achieved": 0,
+      "hmType": {
+        "id": 1,
+        "name": "weight",
+        "units": "kg"
+      }
+    }
+   ]
