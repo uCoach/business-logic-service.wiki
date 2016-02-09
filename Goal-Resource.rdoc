@@ -1,6 +1,7 @@
 ====Register a new Goal for a User
-* Path: POST /user/{userid}/goal
-* Require Authorization: Yes
+* Path: POST /user/goal
+* Requires Authorization: Yes
+* Requires User Token: Yes
 * Accepts: application/json
 * Produces: application/json
 * Body:
