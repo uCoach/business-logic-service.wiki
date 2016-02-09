@@ -45,3 +45,10 @@
         "email": "johnrwjonfe@mail.coa",
         "lastname": "Snow"
      }
+
+====Get Google Authorization Link
+* Path: GET /user/google/authorization
+* Produces: text/html
+* Requires Authorization: Yes
+* Requires User Token: Yes
+* Response: Redirect to Google Authorization page
