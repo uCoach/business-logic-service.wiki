@@ -19,9 +19,10 @@
    }
 
 ====Get Health Measures by user and measure type
-* Path: GET /user/{userid}/measurelist/{typeid}
+* Path: GET /user/measurelist/{typeid}
 * Produces: application/json
 * Require Authorization: Yes
+* Requires User Token: Yes
 * Response:
    [
     {
