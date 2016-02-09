@@ -63,3 +63,80 @@
       }
     }
    ]
+
+====Request Goal-check procedure
+Starts a procedure to check if goals were achieved and update them.
+Returns list of updated goals.
+* Path: GET /user/goal-update[?dateFrom={yyyy-mm-dd}]
+* Requires Authorization: Yes
+* Requires User Token: Yes
+* Produces: application/json
+* Response:
+   [
+    {
+      "id": 6,
+      "frequency": "daily",
+      "objective": "<=",
+      "value": 300,
+      "createdDate": "2016-02-08",
+      "dueDate": "2016-02-08",
+      "achieved": 0,
+      "hmType": {
+        "id": 1,
+        "name": "weight",
+        "units": "kg"
+      }
+    },
+    {
+      "id": 5,
+      "frequency": "daily",
+      "objective": "<=",
+      "value": 300,
+      "createdDate": "2016-02-08",
+      "dueDate": "2016-02-08",
+      "achieved": 1,
+      "hmType": {
+        "id": 1,
+        "name": "weight",
+        "units": "kg"
+      }
+    }
+   ]
+
+====Request Goal-duplication procedure
+Starts a procedure to duplicate recurrent goals.
+* Path: GET /user/goal-update[?dateFrom={yyyy-mm-dd}]
+* Requires Authorization: Yes
+* Requires User Token: Yes
+* Produces: application/json
+* Response:
+   [
+    {
+      "id": 6,
+      "frequency": "daily",
+      "objective": "<=",
+      "value": 300,
+      "createdDate": "2016-02-08",
+      "dueDate": "2016-02-08",
+      "achieved": 0,
+      "hmType": {
+        "id": 1,
+        "name": "weight",
+        "units": "kg"
+      }
+    },
+    {
+      "id": 5,
+      "frequency": "daily",
+      "objective": "<=",
+      "value": 300,
+      "createdDate": "2016-02-08",
+      "dueDate": "2016-02-08",
+      "achieved": 0,
+      "hmType": {
+        "id": 1,
+        "name": "weight",
+        "units": "kg"
+      }
+    }
+   ]
