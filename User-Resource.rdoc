@@ -3,7 +3,6 @@
 * Accepts: application/json
 * Produces: application/json
 * Requires Authorization: Yes
-* Requires User Token: Yes
 * Body:
    {
     "firstname": {first name},
@@ -16,8 +15,8 @@
 * Response:
      {
       "user": {
-        "twitterUsername": "anidi",
-        "firstname": "John",
+        "twitterUsername": "jon_snow",
+        "firstname": "Jon",
         "password": "encryptedPassword",
         "birthdate": "1990-01-01",
         "healthMeasure": [],
@@ -28,3 +27,21 @@
      },
      "token": "650fdcbf86b9b9484fa78934cc5a67ad3380304d2e06e1514b03ad8d3847d27e"
     }
+
+====Get User (by token in headers)
+* Path: GET /user
+* Produces: application/json
+* Requires Authorization: Yes
+* Requires User Token: Yes
+* Response:
+     {
+        "twitterUsername": "jon_snow",
+        "firstname": "Jon",
+        "password": "encryptedPassword",
+        "birthdate": "1990-01-01",
+        "healthMeasure": [],
+        "id": 7,
+        "coach": null,
+        "email": "johnrwjonfe@mail.coa",
+        "lastname": "Snow"
+     }
