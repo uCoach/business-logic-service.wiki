@@ -1,5 +1,5 @@
 ====Create new Health Measure
-* Path: POST /user/{userid}/measure
+* Path: POST /user/measure
 * Accepts: application/json
 * Produces: application/json
 * Requires Authorization: Yes
