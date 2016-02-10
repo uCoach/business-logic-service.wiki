@@ -29,7 +29,7 @@
     }
    }
 ====Request the list of goals
-* Path: GET /user/goalsList
+* Path: GET /user/goalslist
 * Require Authorization: Yes
 * Produces: application/json
 * Response:
